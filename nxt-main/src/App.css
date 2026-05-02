@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #444;
+  margin: 0 0 8px 0;
+}
+
+h3 {
+  color: #555;
+  margin: 0 0 6px 0;
+}
+
+button {
+  margin: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  background-color: #fff;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #e0e0e0;
+}
+
+/* Country box */
+.country-box {
+  background-color: #dce8f5;
+  border: 1px solid #a0bcd8;
+  border-radius: 6px;
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+/* State section inside country */
+.state-section {
+  margin-top: 12px;
+  padding-left: 16px;
+}
+
+/* State box */
+.state-box {
+  background-color: #e8f5e2;
+  border: 1px solid #a5c99a;
+  border-radius: 6px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+/* City section inside state */
+.city-section {
+  margin-top: 10px;
+  padding-left: 16px;
+}
+
+/* City list */
+.city-section ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.city-section li {
+  margin: 4px 0;
+  font-size: 14px;
+}
